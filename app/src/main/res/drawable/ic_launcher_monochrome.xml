@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikon bertema (Android 13+): satu warna, sistem yang mewarnai sesuai wallpaper -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#000000"
+        android:pathData="M39,26 h30 a6,6 0 0 1 6,6 v44 a6,6 0 0 1 -6,6 h-30 a6,6 0 0 1 -6,-6 v-44 a6,6 0 0 1 6,-6 z M40,34 v18 a2,2 0 0 0 4,0 v-8 h8 a2,2 0 0 0 0,-4 h-8 v-4 h10 a2,2 0 0 0 0,-4 h-14 z M58,35 h6 a1.5,1.5 0 0 1 0,3 h-6 a1.5,1.5 0 0 1 0,-3 z M58,41 h6 a1.5,1.5 0 0 1 0,3 h-6 a1.5,1.5 0 0 1 0,-3 z M58,47 h4 a1.5,1.5 0 0 1 0,3 h-4 a1.5,1.5 0 0 1 0,-3 z M40,62 h28 a1.5,1.5 0 0 1 0,3 h-28 a1.5,1.5 0 0 1 0,-3 z M40,68 h28 a1.5,1.5 0 0 1 0,3 h-28 a1.5,1.5 0 0 1 0,-3 z M40,74 h18 a1.5,1.5 0 0 1 0,3 h-18 a1.5,1.5 0 0 1 0,-3 z"
+        android:fillType="evenOdd" />
+</vector>

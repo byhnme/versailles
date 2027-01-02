@@ -1,0 +1,9 @@
+*.jks
+*.keystore
+*.p12
+local.properties
+.gradle/
+build/
+app/build/
+rust/epubcore/target/
+app/src/main/jniLibs/
