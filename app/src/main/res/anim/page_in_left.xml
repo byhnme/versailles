@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Perpindahan layar: geser dengan paralaks, layar lama kembali dari kiri -->
+<set xmlns:android="http://schemas.android.com/apk/res/android" android:shareInterpolator="false">
+    <translate android:fromXDelta="-22%" android:toXDelta="0%" android:duration="400"
+        android:interpolator="@interpolator/emphasized" />
+    <alpha android:fromAlpha="0.6" android:toAlpha="1" android:duration="400" android:interpolator="@interpolator/emphasized" />
+</set>
