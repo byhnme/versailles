@@ -22,9 +22,7 @@ jobs:
         run: cd rust/epubcore && cargo test --release
       - name: Build modul Rust
         run: |
-          VER=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts)
-          CODE=$((32 + GITHUB_RUN_NUMBER))
-          gh release create "v${VER}-${CODE}" app/build/outputs/apk/release/Versailles.apk --title "Versailles ${VER} (build ${CODE})" --notes "$(printf 'versionName: %s\nversionCode: %s\nBuild %s' "$VER" "$CODE" "$GITHUB_SHA")" --target "${GITHUB_SHA}" --latest
+          cd rust/epubcore && cargo ndk -t arm64-v8a -o ../../app/src/main/jniLibs build --release
       
       - uses: gradle/actions/setup-gradle@v6
         with: { gradle-version: "8.7" }
@@ -54,6 +52,10 @@ jobs:
         run: |
           gh release delete latest --cleanup-tag -y || true
           gh release create latest app/build/outputs/apk/release/Versailles.apk --title "Versailles terbaru" --notes "$(printf 'versionName: %s\nversionCode: %s\nBuild %s' "$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts)" "$((32 + GITHUB_RUN_NUMBER))" "$GITHUB_SHA")" --target "${GITHUB_SHA}"
+          # rilis per versi sebagai riwayat; ditandai "Latest" untuk pembaruan di aplikasi
+          VER=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts)
+          CODE=$((32 + GITHUB_RUN_NUMBER))
+          gh release create "v${VER}-${CODE}" app/build/outputs/apk/release/Versailles.apk --title "Versailles ${VER} (build ${CODE})" --notes "$(printf 'versionName: %s\nversionCode: %s\nBuild %s' "$VER" "$CODE" "$GITHUB_SHA")" --target "${GITHUB_SHA}" --latest
       # Salinan artifact tetap dicoba, tetapi kegagalan kuota tidak menggagalkan build.
       - uses: actions/upload-artifact@v7
         continue-on-error: true
