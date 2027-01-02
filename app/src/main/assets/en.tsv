@@ -1,0 +1,1010 @@
+Tutup	Close
+Detail Buku	Book details
+Memuat metadata…	Loading metadata…
+Seri	Series
+Statistik Membaca	Reading statistics
+Deskripsi	Description
+Tidak ada deskripsi yang tersedia	No description available
+Edit metadata	Edit metadata
+Judul	Title
+Menyimpan…	Saving…
+Hapus statistik baca?	Delete reading statistics?
+Progres baca, posisi terakhir, penanda, sorotan, tag, koleksi, dan draf buku ini akan dihapus. File bukunya tidak terpengaruh.	Reading progress, last position, bookmarks, highlights, tags, collections, and drafts for this book will be deleted. The book file is not affected.
+Hapus	Delete
+Statistik baca dihapus	Reading statistics deleted
+Batal	Cancel
+Cari atau ketik alamat web	Search or type a web address
+Unduh EPUB	Download EPUB
+Ketuk saja	Tap only
+Selalu tampil	Always show
+Ketuk + gulir naik	Tap + scroll up
+Bilah atas/bawah	Top/bottom bars
+Dibuka di tab baru (latar belakang)	Opened in a new background tab
+Perpustakaan	Library
+Memuat…	Loading…
+Buka dulu halaman cerita yang ingin diunduh	Open the story page you want to download first
+Pilih berkas EPUB	Choose an EPUB file
+Tidak ada berkas EPUB	No EPUB files
+Halaman ini tidak punya tautan unduhan EPUB. Isinya bisa diubah jadi EPUB, tapi hasilnya konversi: tata letak, huruf, dan gambar tertentu (mis. SVG) bisa berbeda dari aslinya. Kalau situs ini punya halaman buku atau unduhan, buka itu dulu.	This page has no EPUB download link. Its content can be turned into an EPUB, but that is a conversion: layout, fonts, and some images (e.g. SVG) may differ from the original. If this site has a book or download page, open that first.
+Ubah jadi EPUB	Convert to EPUB
+Buka halaman cerita atau salah satu bab dulu	Open the story page or a chapter first
+Modul Rust tidak termuat	Rust module not loaded
+Hanya berkas EPUB yang bisa diunduh dari sini	Only EPUB files can be downloaded here
+File sudah ada	File already exists
+Timpa	Overwrite
+Tidak bisa menimpa; disimpan dengan nama baru	Couldn't overwrite; saved under a new name
+Nama baru	New name
+Memeriksa tautan unduhan…	Checking download link…
+Server tidak mengirim EPUB	The server didn't send an EPUB
+Tetap unduh	Download anyway
+Ubah halaman	Convert page
+Gagal memulai unduhan: 	Couldn't start download: 
+Hapus bookmark	Remove bookmark
+Bookmark halaman ini	Bookmark this page
+Buka halaman dulu, lalu simpan ke perpustakaan	Open a page first, then save it to the library
+Modul Rust tidak termuat; bookmark tidak bisa diubah	Rust module not loaded; bookmarks can't be changed
+Modul Rust tidak termuat; riwayat dan pemblokir iklan tidak tersedia	Rust module not loaded; history and ad blocker unavailable
+Bilah atas/bawah: 	Top/bottom bars: 
+Riwayat	History
+Riwayat unduhan	Download history
+Pemblokir iklan: aktif (matikan)	Ad blocker: on (turn off)
+Pemblokir iklan: mati (aktifkan)	Ad blocker: off (turn on)
+Pemblokir iklan aktif	Ad blocker on
+Pemblokir iklan mati	Ad blocker off
+Perbarui daftar filter iklan	Update ad filter lists
+Aturan filter sendiri…	Custom filter rules…
+Mengunduh daftar filter…	Downloading filter lists…
+Aturan filter sendiri	Custom filter rules
+Satu aturan per baris, gaya EasyList. Contoh: ||iklan.contoh.com^ memblokir sebuah domain, ##.kotak-iklan menyembunyikan elemen.	One rule per line, EasyList style. Example: ||iklan.contoh.com^ blocks a domain, ##.kotak-iklan hides an element.
+Simpan	Save
+Gagal memuat aturan	Couldn't load rules
+Hapus semua	Delete all
+Hapus semua?	Delete all?
+Seluruh riwayat unduhan dihapus. File yang sudah diunduh tidak ikut terhapus.	All download history will be deleted. Downloaded files are kept.
+Seluruh riwayat halaman dihapus.	All page history deleted.
+Selesai	Done
+Gagal	Failed
+Mengunduh…	Downloading…
+Buka	Open
+Unduh ulang	Download again
+Salin alamat sumber	Copy source address
+Hapus dari riwayat	Remove from history
+Masih mengunduh…	Still downloading…
+Unduhan ini gagal. Tekan lama untuk mengunduh ulang.	This download failed. Long-press to download again.
+Lokasi file tidak diketahui	File location unknown
+Disalin	Copied
+Perpustakaan online	Online library
+Buka situs bacaan, cari ceritanya, lalu ketuk Unduh EPUB di bawah. Bila halaman menyediakan berkas EPUB (Project Gutenberg, Standard Ebooks, dll.) berkas itu yang diunduh; bila tidak, isi halaman diubah jadi EPUB lengkap dengan gambar. Ketuk bintang untuk menyimpan halaman mana pun ke daftar ini; ketuk bintang kuning (atau tekan lama di daftar) untuk menghapusnya. Katalog OPDS juga bisa dihapus dengan tekan lama. Ketik alamat atau kata kunci di kolom atas untuk situs lain. Untuk bacaan pribadi; hormati hak cipta penulis.	Open a reading site, find a story, then tap Download EPUB below. If the page offers an EPUB file (Project Gutenberg, Standard Ebooks, etc.) that file is downloaded; otherwise the page is converted into an EPUB with its images. Tap the star to save any page to this list; tap the yellow star (or long-press in the list) to remove it. OPDS catalogs can also be removed by long-pressing. Type an address or keywords above for other sites. For personal reading; respect authors' copyright.
+Katalog OPDS	OPDS catalogs
+Tambah / kelola katalog	Add / manage catalogs
+Pulihkan katalog bawaan	Restore default catalogs
+Situs	Sites
+Belum ada. Buka situs lewat kolom alamat, lalu ketuk bintang.	Nothing yet. Open a site from the address bar, then tap the star.
+Hapus katalog ini?	Delete this catalog?
+Hapus situs ini?	Delete this site?
+Membuka…	Opening…
+Tidak ada gambar di arsip ini	No images in this archive
+Menyimpan gambar butuh Android 10 ke atas	Saving images requires Android 10 or later
+Gambar tersimpan di Pictures/FileViewer	Image saved to Pictures/FileViewer
+Gagal menyimpan gambar: 	Couldn't save image: 
+Lewati	Skip
+✓ Akses file sudah aktif	✓ File access is on
+Akses file belum aktif	File access is off
+Mulai	Start
+Izinkan akses file	Allow file access
+Nanti saja	Later
+Lanjut	Next
+Pilih teks dulu	Select text first
+Izin tulis tidak diberikan	Write permission not granted
+Gambar tersimpan	Image saved
+Gagal menyimpan gambar	Couldn't save image
+Sorot	Highlight
+Catatan	Note
+Kamus	Dictionary
+Terjemahkan	Translate
+Perubahan belum disimpan	Unsaved changes
+Buang	Discard
+Cari & ganti	Find & replace
+Penanda halaman	Bookmarks
+Pilih paket ikon dari icones.js.org (Iconify). Perlu internet hanya saat mengunduh; setelah itu ikon tersimpan di HP dan dipakai offline. Paket lain bisa dipakai dengan mengetik namanya (prefix) di bawah, mis. lucide.	Choose an icon pack from icones.js.org (Iconify). Internet is only needed while downloading; after that icons are stored on the phone and work offline. Other packs can be used by typing their name (prefix) below, e.g. lucide.
+prefix paket, mis. lucide	pack prefix, e.g. lucide
+Ikon: …	Icons: …
+Ikon bawaan dipakai	Using built-in icons
+Isi nama paket dulu.	Enter a pack name first.
+Unduh & pakai	Download & use
+Tahan paket yang sudah tersimpan untuk menghapusnya.	Long-press a saved pack to delete it.
+Paket ikon	Icon packs
+Ketik nama font persis seperti di fonts.google.com, lalu unduh. Perlu internet hanya saat mengunduh; setelah itu font tersimpan di HP dan dipakai offline. Huruf tebal dan miring (termasuk tebal+miring) ikut diunduh bila font itu punya; kalau tidak ada, dibuat otomatis dari huruf biasa. Tebal/miring asli butuh Android 10 ke atas.	Type the font name exactly as on fonts.google.com, then download. Internet is only needed while downloading; after that the font is stored on the phone and works offline. Bold and italic styles are downloaded if the font has them; otherwise they are generated. Real bold/italic needs Android 10 or later.
+mis. Lora	e.g. Lora
+Isi nama font dulu.	Enter a font name first.
+Melengkapi huruf tebal/miring…	Fetching bold/italic styles…
+ (huruf biasa saja)	 (regular only)
+Sudah diunduh (ketuk untuk memakai, tahan untuk menghapus)	Downloaded (tap to use, long-press to delete)
+Populer (ketuk untuk mengisi nama)	Popular (tap to fill in the name)
+Font sistem dari Google Fonts	System font from Google Fonts
+Font cerita dari Google Fonts	Story font from Google Fonts
+Pakai	Use
+Semua pengaturan dikembalikan ke default	All settings reset to default
+Font cerita	Story font
+Font dari Google Fonts…	Font from Google Fonts…
+Font sistem (menu, dialog, tombol)	System font (menus, dialogs, buttons)
+Berlaku penuh setelah aplikasi dibuka ulang	Fully applied after reopening the app
+Font sistem dari Google Fonts…	System font from Google Fonts…
+Ikon	Icons
+Paket ikon (Iconify)…	Icon pack (Iconify)…
+Ukuran huruf aplikasi	App text size
+Ukuran ikon	Icon size
+Ukuran huruf dasar (px)	Base font size (px)
+Jarak baris	Line spacing
+Rapat	Tight
+Lega	Loose
+Jarak antar paragraf, kata, dan huruf	Paragraph, word, and letter spacing
+Antar paragraf	Paragraphs
+Antar kata	Words
+Standar	Standard
+Antar huruf	Letters
+Spasi standar	Default spacing
+Margin kiri-kanan	Side margins
+Sempit	Narrow
+Lebar	Wide
+Tampilan baca	Reading layout
+Tema baca	Reading theme
+Putih	White
+Gelap	Dark
+Kustom	Custom
+Warna kertas	Paper color
+Warna teks	Text color
+Mode malam otomatis	Auto night mode
+Mati	Off
+Ikut sistem	Follow system
+Ikut jam	By time
+Filter cahaya biru	Blue light filter
+Kecerahan layar	Screen brightness
+Ikuti sistem	Use system setting
+Ketuk + scroll naik	Tap + scroll up
+Scroll cepat	Fast scroll
+Tampil	Show
+Sembunyi	Hide
+Tombol volume	Volume buttons
+Volume biasa	Normal volume
+Ganti halaman	Turn pages
+Pengaturan ini disimpan sebagai default	These settings are saved as default
+Teks & tampilan	Text & display
+Terakhir dipakai	Recently used
+Semua menu	All menus
+Hapus file ini (ke tempat sampah)…	Delete this file (to trash)…
+Tempat sampah…	Trash…
+Ketik nama file atau folder	Type a file or folder name
+Tidak tersedia untuk file ini	Not available for this file
+Cari belum tersedia untuk tampilan ini	Search isn't available in this view yet
+Hanya untuk EPUB	EPUB only
+Simpan perubahan dulu; alat bekerja pada file asli	Save your changes first; the tool works on the original file
+File belum punya lokasi; simpan dulu	The file has no location yet; save it first
+Tidak ada file yang terbuka	No file is open
+Tautan ke bagian di bab ini	Link to a part of this chapter
+Tujuan tautan tidak ditemukan	Link target not found
+Tautan relatif tidak bisa dibuka	Relative link can't be opened
+Jenis tautan ini tidak didukung	This link type isn't supported
+Tidak ada aplikasi untuk membuka tautan ini	No app can open this link
+Buka tautan eksternal	Open external link
+Browser luar	External browser
+Gambar tidak bisa ditampilkan	Image can't be displayed
+Simpan gambar?	Save image?
+Gambar disimpan ke galeri (Pictures/FileViewer).	Image saved to gallery (Pictures/FileViewer).
+Pilih tempat menyimpan gambar.	Choose where to save the image.
+Gambar ini tidak bisa disimpan	This image can't be saved
+Editor hanya untuk file EPUB	The editor is for EPUB files only
+Simpan file dulu	Save the file first
+Ganti nama dibatalkan	Rename cancelled
+Gagal memulihkan ke folder itu	Couldn't restore to that folder
+Pembaca dan penyunting EPUB	EPUB reader and editor
+Buka file	Open file
+Gabung EPUB	Merge EPUB
+Unduh Cerita	Download Story
+Proses banyak EPUB	Batch EPUB
+Unggah ke cloud	Upload to cloud
+Cari file	Search files
+Cari isi semua buku	Search inside all books
+Hapus folder?	Remove folder?
+Hapus dari favorit?	Remove from favorites?
+Belum ada file. Ketuk Buka file atau + Folder.	No files yet. Tap Open file or + Folder.
+Rak buku	Bookshelf
++ Koleksi	+ Collection
+Terakhir dibuka	Last opened
+Nama	Name
+Tanggal	Date
+Ukuran	Size
+Tidak ada buku yang cocok.	No matching books.
+Terapkan	Apply
+Ke halaman	Go to page
+Efek sampul buku (punggung, kilau, bayangan)	Book cover effect (spine, shine, shadow)
+Kolom grid (1–4)	Grid columns (1–4)
+Tampilan rak buku	Bookshelf view
+Hapus juga data statistik baca buku ini	Also delete reading statistics for this book
+Progres baca, posisi terakhir, penanda, sorotan, tag, koleksi, dan draf buku ini. Bila file nanti dipulihkan dari tempat sampah, data ini tidak ikut kembali. Statistik harian (menit/kata) bersifat global dan tidak dihapus.	Reading progress, last position, bookmarks, highlights, tags, collections, and drafts for this book. If the file is later restored from trash, this data won't come back. Daily statistics (minutes/words) are global and are kept.
+Hapus file ini?	Delete this file?
+Memindahkan…	Moving…
+Dipindah ke tempat sampah, data baca dihapus	Moved to trash, reading data deleted
+Dipindah ke tempat sampah	Moved to trash
+Gagal menghapus (penyimpanan tidak mengizinkan). File asli tidak diubah.	Couldn't delete (storage doesn't allow it). The original file is unchanged.
+Nama tidak valid	Invalid name
+Nama tidak boleh kosong	Name can't be empty
+Ganti nama file	Rename file
+Ketik nama baru untuk file ini.	Type a new name for this file.
+File tidak ditemukan	File not found
+Hapus dari rak	Remove from shelf
+Biarkan	Keep
+Mengganti nama…	Renaming…
+Pilih folder tempat file ini berada (sekali saja) agar bisa diganti nama	Choose the folder containing this file (only once) so it can be renamed
+File tidak ditemukan di folder yang dipilih. Pilih folder yang benar-benar berisi file ini (boleh folder di atasnya)	File not found in the chosen folder. Pick the folder that really contains it (a parent folder is fine)
+Gagal ganti nama: nama sudah dipakai atau penyimpanan tidak mengizinkan	Rename failed: the name is taken or storage doesn't allow it
+Tip: geser file ke kiri untuk hapus, ke kanan untuk ganti nama	Tip: swipe left to delete, right to rename
+Tempat sampah	Trash
+Pulihkan	Restore
+Hapus permanen	Delete permanently
+Dihapus permanen	Permanently deleted
+Kosongkan	Empty
+Kosongkan tempat sampah?	Empty the trash?
+Semua file di dalamnya dihapus permanen dan tidak bisa dipulihkan.	All files in it will be permanently deleted and can't be restored.
+Tempat sampah dikosongkan	Trash emptied
+Folder asal tidak bisa ditulis. Pilih folder tujuan.	The original folder isn't writable. Choose a destination folder.
+Nama koleksi	Collection name
+Koleksi baru	New collection
+Buat	Create
+Belum ada koleksi. Ketuk \"Koleksi baru\" untuk membuat.	No collections yet. Tap \"New collection\" to create one.
+Koleksi: 	Collection: 
+Ganti nama…	Rename…
+Hapus koleksi (bukunya tetap di rak)	Delete collection (books stay on the shelf)
+Ganti nama koleksi	Rename collection
+Tag baru (pisahkan dengan koma)	New tags (comma separated)
+Cadangan otomatis aktif	Auto backup is on
+Berkas cadangan tidak valid	Invalid backup file
+Belum aktif. Pilih sebuah folder, lalu penanda, sorotan, posisi dan progres baca, tag, serta koleksi dicadangkan otomatis setiap kali kamu keluar dari aplikasi.	Not active. Choose a folder, and bookmarks, highlights, reading position and progress, tags, and collections are backed up every time you leave the app.
+Pilih folder…	Choose folder…
+Ganti folder…	Change folder…
+Cadangkan sekarang	Back up now
+Mencadangkan…	Backing up…
+Pulihkan dari berkas cadangan…	Restore from backup file…
+Pulihkan versi sebelumnya file ini…	Restore a previous version of this file…
+Matikan cadangan otomatis	Turn off auto backup
+Cadangan otomatis dimatikan	Auto backup turned off
+Cadangan & pemulihan	Backup & restore
+Ganti	Replace
+Folder kosong.	Empty folder.
+Tampilkan di beranda	Show on home
+Kembali	Back
+Cari isi file di folder ini	Search file contents in this folder
+Cari nama file atau folder	Search file or folder names
+Mencari di subfolder…	Searching subfolders…
+Tidak ada yang cocok.	No matches.
+File MOBI tidak bisa dibuka	MOBI file can't be opened
+File tidak bisa diubah menjadi bacaan	This file can't be turned into readable text
+Format ini belum didukung. Yang bisa dibuka: EPUB, MOBI, AZW3, TXT, HTML, MHT, FB2, CBZ, PDF, dan gambar.	This format isn't supported yet. Supported: EPUB, MOBI, AZW3, TXT, HTML, MHT, FB2, CBZ, PDF, and images.
+Ukuran huruf (px)	Font size (px)
+Pilih cepat	Quick pick
+Ukuran huruf teks terpilih	Selected text size
+Tidak ada lagi	No more
+Belum ada pola tersimpan	No saved patterns yet
+Riwayat masih kosong	History is empty
+(kosong)	(empty)
+Dihapus	Deleted
+Dikosongkan	Cleared
+Cari	Search
+Ganti dengan	Replace with
+Abaikan huruf besar/kecil	Ignore case
+Semua bab di EPUB ini	All chapters in this EPUB
+Riwayat pencarian	Search history
+Pola	Patterns
+Pola tersimpan	Saved patterns
+Simpan pola	Save pattern
+Isi kolom Cari dulu	Fill in the Search field first
+Pola disimpan	Pattern saved
+Ganti semua	Replace all
+Pola ini bisa cocok dengan teks kosong; ubah polanya	This pattern can match empty text; change it
+Regex tidak valid: 	Invalid regex: 
+Gagal: 	Failed: 
+Tidak ditemukan	Not found
+Penggantian tidak valid: 	Invalid replacement: 
+Ganti di semua bab?	Replace in all chapters?
+\n\nPerubahan baru tersimpan ke file saat kamu menekan simpan.	\n\nChanges are only written to the file when you press save.
+Aktifkan mode edit dulu	Turn on edit mode first
+Ganti semua?	Replace all?
+Letakkan kursor di paragraf atau pilih gambar dulu	Put the cursor in a paragraph or select an image first
+Tidak ada teks di sini	No text here
+Rata tengah	Center
+Rata kanan	Align right
+Rata kiri-kanan	Justify
+Rata kiri	Align left
+Pilih teks yang mau dijadikan tautan	Select the text to turn into a link
+Jadikan tautan	Make link
+Ubah tautan	Edit link
+Alamat tautan kosong	Link address is empty
+Tautan dipasang	Link added
+Hapus tautan	Remove link
+Tautan dihapus	Link removed
+Sorotan dihapus	Highlight removed
+Teks disorot	Text highlighted
+Catatan dihapus	Note deleted
+Catatan disimpan	Note saved
+Tulis catatan…	Write a note…
+Catatan sorotan	Highlight note
+Hapus catatan	Delete note
+Buka file dulu	Open a file first
+Belum ada sorotan. Pilih teks lalu ketuk Sorot.	No highlights yet. Select text, then tap Highlight.
+Semua sorotan dihapus	All highlights deleted
+ · tahan = catatan	 · hold = note
+Hapus semua sorotan?	Delete all highlights?
+Penanda ditambahkan	Bookmark added
+Penanda hanya untuk teks atau EPUB yang sedang dibuka	Bookmarks only work for open text or EPUB
+Hapus…	Delete…
+Hapus penanda	Delete bookmark
+Penanda dihapus	Bookmark deleted
+Mencari…	Searching…
+Kalimat yang dicari	Sentence to search for
+Folder yang ditambahkan (termasuk subfolder)	Added folders (including subfolders)
+Folder: 	Folder: 
+ (termasuk subfolder)	 (including subfolders)
+Mencari kalimat di dalam isi EPUB (bukan hanya nama file). Pencarian pertama membaca semua file dan agak lama; hasilnya disimpan sebagai indeks sehingga pencarian berikutnya cepat.	Searches for a sentence inside EPUB contents (not just file names). The first search reads every file and takes a while; results are indexed so later searches are fast.
+ cocok	 matches
+Ketik minimal 2 huruf	Type at least 2 characters
+Pilih Rak buku atau Folder	Choose Bookshelf or Folder
+Menyiapkan daftar file…	Preparing file list…
+Tidak ada buku untuk dicari. Buka beberapa buku atau tambahkan folder dulu.	No books to search. Open some books or add a folder first.
+Cari di semua buku	Search all books
+Hapus indeks	Delete index
+Indeks masih kosong	Index is empty
+Buka teks atau EPUB dulu	Open text or EPUB first
+Hanya di file / bab ini	This file / chapter only
+Seluruh EPUB (semua bab)	Whole EPUB (all chapters)
+hapus spasi ganda serta spasi/indentasi di awal dan akhir baris	remove double spaces and leading/trailing spaces and indentation
+hapus baris / paragraf kosong berlebih	remove extra blank lines / paragraphs
+Rapikan teks	Tidy up text
+Pilih minimal satu	Choose at least one
+Tidak ada yang perlu dirapikan	Nothing to tidy
+Modul EPUB tidak ada di APK ini	This APK has no EPUB module
+Hasil rapikan	Tidy result
+Menghitung…	Counting…
+Bab ini: belum dibaca	This chapter: unread
+Bab ini: sudah dibaca	This chapter: read
+Setel ulang	Reset
+Penanda bab dibaca dihapus	Read mark removed
+Belum ada rentetan	No streak yet
+Baca minimal 1 menit hari ini untuk memulai. 	Read at least 1 minute today to start. 
+Baca 1 menit hari ini supaya rentetan tidak putus. 	Read 1 minute today to keep your streak. 
+28 hari terakhir; makin pekat makin lama membaca. Satu hari dihitung bila membaca minimal 1 menit.	Last 28 days; darker means longer reading. A day counts after at least 1 minute.
+Statistik membaca	Reading statistics
+Atur target…	Set goal…
+Menit per hari (0 = tanpa target)	Minutes per day (0 = no goal)
+Target baca harian	Daily reading goal
+Target disimpan	Goal saved
+Tidak ada hasil Alat EPUB yang bisa diurungkan di file ini	No EPUB tool result to undo for this file
+Urungkan hasil Alat EPUB?	Undo EPUB tool result?
+File hasil yang baru dibuat akan dihapus dan file asli dibuka kembali. File asli tidak pernah diubah oleh alat.	The new result file will be deleted and the original reopened. Tools never change the original.
+Urungkan	Undo
+Dibatalkan: hasil dipindah ke tempat sampah, file asli dibuka	Undone: result moved to trash, original opened
+File asli dibuka; hasil tidak bisa dihapus otomatis, hapus manual bila perlu	Original opened; the result couldn't be deleted automatically, remove it manually if needed
+Buka dengan	Open with
+Tidak ada aplikasi lain yang bisa membuka file ini	No other app can open this file
+Ganti nama	Rename
+Hapus bab ini	Delete this chapter
+Pilih banyak bab untuk dihapus…	Choose several chapters to delete…
+Gagal mengganti nama: modul EPUB tidak tersedia	Rename failed: EPUB module unavailable
+Entri tidak ditemukan di daftar isi	Entry not found in table of contents
+Diganti nama	Renamed
+Bab terakhir tidak bisa dihapus	The last chapter can't be deleted
+Hapus bab ini?	Delete this chapter?
+Pilih bab yang dihapus	Choose chapters to delete
+Belum ada bab dipilih	No chapter selected
+Tidak bisa menghapus semua bab; sisakan minimal satu	Can't delete every chapter; keep at least one
+\n\nDibuang dari buku (file bab, urutan baca, dan daftar isi). Baru permanen setelah EPUB disimpan; bisa diurungkan sekali langkah.	\n\nRemoved from the book (chapter file, reading order, and contents). Permanent only after saving the EPUB; can be undone once.
+Gagal menghapus bab: modul EPUB tidak tersedia	Couldn't delete chapter: EPUB module unavailable
+Daftar isi gagal diperbarui; periksa lewat Alat EPUB sebelum menyimpan	Couldn't update contents; check with EPUB tools before saving
+Struktur EPUB bermasalah setelah menghapus; jangan simpan, buka ulang file	EPUB structure is broken after deleting; don't save, reopen the file
+Belum ada perubahan struktur untuk diurungkan	No structure change to undo
+Catatan urungkan rusak	Undo record is damaged
+Urungkan: 	Undo: 
+Struktur EPUB bermasalah setelah diurungkan; buka ulang file tanpa menyimpan	EPUB structure is broken after undo; reopen without saving
+Diurungkan	Undone
+Gagal mengurungkan: 	Undo failed: 
+Struktur EPUB bermasalah; jangan simpan, buka ulang file	EPUB structure is broken; don't save, reopen the file
+Judul di daftar isi	Title in contents
+Judul tidak boleh kosong	Title can't be empty
+Tambah bab	Add chapter
+File OPF tidak ditemukan	OPF file not found
+Tidak ada bab yang bisa disisipkan	No chapters to insert
+Tidak ada bab yang berhasil disisipkan	No chapters could be inserted
+Tambah bab baru (setelah bab ini)	Add new chapter (after this one)
+Tambah	Add
+Gagal menambah bab	Couldn't add chapter
+Aktifkan mode edit lalu ketuk posisi pemisah di dalam teks	Turn on edit mode, then tap the split point in the text
+Pecah bab di posisi kursor	Split chapter at cursor
+Pecah	Split
+Tidak ada bab berikutnya	No next chapter
+Gabung dengan bab berikutnya?	Merge with next chapter?
+Isi \"	The content of \"
+\" ditambahkan ke akhir bab ini, lalu bab itu dibuang dari buku. Baru permanen setelah EPUB disimpan; bisa diurungkan sekali langkah.	\" will be appended to this chapter, then that chapter is removed. Permanent only after saving; can be undone once.
+Gabung	Merge
+Gagal menggabung bab	Couldn't merge chapters
+Tidak ada teks sesudah kursor	No text after the cursor
+Gagal memecah bab	Couldn't split chapter
+Deskripsi / sinopsis	Description / synopsis
+Metadata buku	Book metadata
+Kode bahasa tidak valid (contoh: id, en, ja, zh-TW)	Invalid language code (e.g. id, en, ja, zh-TW)
+Nomor seri harus angka, mis. 1 atau 2.5	Series number must be a number, e.g. 1 or 2.5
+Isi nama seri dulu	Enter a series name first
+Tanggal tidak valid (contoh: 2024, 2024-05, 2024-05-17)	Invalid date (e.g. 2024, 2024-05, 2024-05-17)
+Metadata gagal disimpan (modul EPUB)	Couldn't save metadata (EPUB module)
+Metadata lanjutan gagal disimpan	Couldn't save advanced metadata
+OPF tidak mendeklarasikan namespace dc; metadata tidak diubah	OPF doesn't declare the dc namespace; metadata unchanged
+Tidak ada perubahan	No changes
+Metadata tidak disimpan: 	Metadata not saved: 
+Metadata diubah. Tersimpan ke file saat kamu menyimpan.	Metadata changed. It is written to the file when you save.
+Buku hanya punya satu bab	The book has only one chapter
+Hanya ada satu entri	There is only one entry
+Susun ulang: tahan ikon di kanan, lalu geser	Reorder: hold the icon on the right, then drag
+Urutan tidak berubah	Order unchanged
+Gagal menyusun ulang: modul EPUB tidak tersedia	Reorder failed: EPUB module unavailable
+Urutan tidak konsisten; tidak ada yang diubah	Inconsistent order; nothing changed
+Struktur EPUB bermasalah setelah disusun ulang; jangan simpan, buka ulang file	EPUB structure is broken after reordering; don't save, reopen the file
+Urutan bab diubah. Tersimpan ke file saat kamu menyimpan.	Chapter order changed. It is written to the file when you save.
+Gambar tidak bisa dibaca	Image can't be read
+Ganti sampul	Change cover
+Membaca gambar buku…	Reading book images…
+Buku ini belum punya gambar. Pilih dari galeri atau buat sampul teks.	This book has no images yet. Choose from the gallery or make a text cover.
+Gambar ini sudah jadi sampul saat ini	This image is already the cover
+Sampul saat ini	Current cover
+Gagal membuat gambar sampul	Couldn't create cover image
+Tanpa Judul	Untitled
+Memproses sampul…	Processing cover…
+Simpan cerita	Save story
+Simpan sebagai…	Save as…
+File belum punya lokasi	The file has no location yet
+Belum ada cadangan untuk file ini	No backup for this file yet
+Cadangan (versi sebelum ditimpa)	Backups (version before overwrite)
+Pulihkan cadangan ini?	Restore this backup?
+Isi file sekarang akan diganti dengan cadangan 	The current file will be replaced with the backup 
+Dipulihkan	Restored
+Gagal memulihkan: 	Restore failed: 
+Draf belum tersimpan ditemukan	Unsaved draft found
+Ada perubahan yang belum sempat disimpan (	There are changes that weren't saved (
+). Pulihkan?	). Restore?
+Nanti	Later
+Draf dipulihkan	Draft restored
+Gagal memulihkan draf	Couldn't restore draft
+Periksa EPUB: ada masalah	EPUB check: problems found
+\n\nPerbaiki otomatis (tutup/buang tag yang rusak) lalu simpan?	\n\nAuto-fix (close/remove broken tags) and save?
+Perbaiki & simpan	Fix & save
+Simpan apa adanya	Save as is
+Membaca judul di semua bab…	Reading titles from all chapters…
+Sertakan bab tanpa judul h1/h2 (sebagai \"Bab N\")	Include chapters without h1/h2 titles (as \"Chapter N\")
+\n\nContoh:\n	\n\nExample:\n
+Buat ulang daftar isi	Rebuild table of contents
+Buat ulang	Rebuild
+Memeriksa struktur EPUB…	Checking EPUB structure…
+Pemeriksaan gagal	Check failed
+Hasil pemeriksaan tidak terbaca	Couldn't read check result
+Periksa EPUB	Check EPUB
+Tidak ditemukan masalah pada struktur EPUB ini.	No structural problems found in this EPUB.
+Perbaiki otomatis	Auto-fix
+Perbaikan gagal; perubahan dibatalkan	Fix failed; changes cancelled
+Tidak ada file untuk diunggah	No files to upload
+Tidak bisa membuka menu bagikan: 	Couldn't open share menu: 
+Atur penyimpanan cloud dulu	Set up cloud storage first
+Menyiapkan…	Preparing…
+Mengunggah ke cloud	Uploading to cloud
+Sembunyikan	Hide
+Unggah selesai: 	Upload finished: 
+Unggah bermasalah: 	Upload problem: 
+Unggah selesai	Upload finished
+Unggah selesai dengan masalah	Upload finished with problems
+Membaca isi folder…	Reading folder…
+Folder kosong atau tidak bisa dibaca	Folder is empty or unreadable
+Masuk sebagai: 	Signed in as: 
+Folder utama	Root folder
+Keluar dari akun	Sign out
+Membuka halaman login…	Opening login page…
+Berhasil masuk. Sekarang pilih folder tujuan.	Signed in. Now choose a destination folder.
+Cara mendapatkan Client ID	How to get a Client ID
+Alamat folder WebDAV (https://…)	WebDAV folder address (https://…)
+Nama pengguna	Username
+Kata sandi / kata sandi aplikasi	Password / app password
+Aktifkan unggah otomatis folder di bawah (saat aplikasi dibuka dan ditutup)	Auto-upload the folders below (when the app opens and closes)
+Alamat WebDAV harus diawali https://	WebDAV address must start with https://
+Penyimpanan cloud dinonaktifkan	Cloud storage disabled
+Masuk ke akun dulu	Sign in first
+Pilih folder cloud dulu	Choose a cloud folder first
+Unggah semua buku di rak	Upload all shelf books
+Pilih file untuk diunggah…	Choose files to upload…
+Hapus folder otomatis?	Remove auto folder?
+Tambah folder otomatis…	Add auto folder…
+Unggah satu folder sekarang…	Upload one folder now…
+Tersimpan. Tujuan: 	Saved. Destination: 
+1. Buka console.cloud.google.com dan buat Project.\n2. APIs & Services → Library → aktifkan \"Google Drive API\".\n3. OAuth consent screen: pilih External, isi nama aplikasi dan email, lalu tambahkan email Google Anda di Test users.\n4. Credentials → Create credentials → OAuth client ID → tipe \"Desktop app\".\n5. Salin Client ID dan Client Secret ke aplikasi ini.\n\nCatatan: selama status Testing, login Google berlaku 7 hari lalu perlu masuk ulang. Ubah ke In production agar lebih lama (akan muncul peringatan aplikasi belum diverifikasi, tinggal dilanjutkan). Akses penuh ke Drive diperlukan supaya Anda bisa memilih folder yang sudah ada.	1. Open console.cloud.google.com and create a Project.\n2. APIs & Services → Library → enable \"Google Drive API\".\n3. OAuth consent screen: choose External, enter app name and email, then add your Google email under Test users.\n4. Credentials → Create credentials → OAuth client ID → type \"Desktop app\".\n5. Copy the Client ID and Client Secret into this app.\n\nNote: while status is Testing, Google sign-in lasts 7 days. Switch to In production for longer (an unverified-app warning appears; just continue). Full Drive access is needed so you can pick an existing folder.
+1. Buka dropbox.com/developers/apps → Create app → Scoped access → Full Dropbox.\n2. Tab Permissions: centang files.metadata.read, files.metadata.write, files.content.read, files.content.write, account_info.read lalu Submit.\n3. Tab Settings → Redirect URIs: tambahkan http://localhost:38125/oauth\n4. Salin \"App key\" ke kolom Client ID. Tidak perlu Client Secret.	1. Open dropbox.com/developers/apps → Create app → Scoped access → Full Dropbox.\n2. Permissions tab: check files.metadata.read, files.metadata.write, files.content.read, files.content.write, account_info.read, then Submit.\n3. Settings tab → Redirect URIs: add http://localhost:38125/oauth\n4. Copy the \"App key\" into Client ID. Client Secret is not needed.
+Mengerti	Got it
+Memuat folder…	Loading folders…
+Gagal memuat folder	Couldn't load folders
+⬆ Naik satu tingkat	⬆ Up one level
+(tidak ada subfolder)	(no subfolders)
+Pilih folder ini	Choose this folder
+Target baca hari ini tercapai 🎉	Today's reading goal reached 🎉
+Izin tulis hilang	Write permission lost
+Android menolak menulis ke file ini (dibuka lewat file manager). Aktifkan \"Akses semua file\" untuk Versailles reader sekali saja; setelah itu simpan tidak akan meminta izin lagi.	Android refused to write to this file (opened via a file manager). Turn on \"All files access\" for Versailles reader once; after that saving won't ask again.
+Buka pengaturan	Open settings
+Buka Pengaturan > Aplikasi > Versailles reader > Izin	Open Settings > Apps > Versailles reader > Permissions
+Izin sekali	Allow once
+Gagal meminta izin	Couldn't request permission
+Gagal menyimpan ke file asli	Couldn't save to the original file
+Daftar isi\nTahan untuk mengubah	Contents\nHold to edit
+% dibaca	% read
+Susun	Reorder
+Ulang	Rebuild
+Tersimpan	Saved
+Halaman sebelumnya	Previous page
+Halaman berikutnya	Next page
+Jeda	Pause
+Putar	Play
+Menyiapkan suara…	Preparing voice…
+Suara teks tidak tersedia di HP ini	Text-to-speech isn't available on this phone
+Kecepatan baca	Reading speed
+Kalimat sebelumnya	Previous sentence
+Kalimat berikutnya	Next sentence
+Tutup pembacaan	Close read aloud
+Grafik waktu baca 7 hari terakhir	Reading time, last 7 days
+Kalender membaca 28 hari terakhir	Reading calendar, last 28 days
+Bab N	Chapter N
+modul EPUB gagal dipakai	EPUB module failed
+Izin notifikasi ditolak: pengecekan tetap jalan tetapi tanpa pemberitahuan. Aktifkan lewat Pengaturan aplikasi.	Notification permission denied: checks still run but without alerts. Enable it in app settings.
+Modul Rust (libepubcore.so) tidak ada di APK ini. Build ulang dengan langkah Rust yang berhasil.	The Rust module (libepubcore.so) is missing from this APK. Rebuild with a successful Rust step.
+Jelajahi dan unduh buku dari katalog OPDS. Ketuk katalog untuk membukanya; tekan lama untuk mengubah atau menghapus.	Browse and download books from OPDS catalogs. Tap a catalog to open it; long-press to edit or delete.
+Tambah Katalog	Add catalog
+Ubah Katalog	Edit catalog
+Alamat harus diawali http:// atau https://	Address must start with http:// or https://
+Muat lebih banyak	Load more
+\nAlamat: 	\nAddress: 
+Coba lagi	Try again
+Buka situs di browser	Open site in browser
+Tidak ada isi di halaman ini.	This page is empty.
+Mencari di situs Standard Ebooks. Buka bukunya, lalu ketuk Unduh EPUB.	Searching the Standard Ebooks site. Open a book, then tap Download EPUB.
+Alamat pencarian katalog ini tidak terbaca	This catalog's search address can't be read
+(tanpa judul)	(untitled)
+Tidak ada format yang bisa diunduh.	No downloadable format.
+Unduh 	Download 
+Tidak bisa membaca file	Couldn't read file
+Hasil ditampilkan dulu sebagai pratinjau (bisa dibatalkan), lalu disimpan sebagai file baru; file asli tidak diubah.	The result is previewed first (you can cancel), then saved as a new file; the original is unchanged.
+Sisipkan satu atau beberapa EPUB sebagai judul baru di dalam buku ini, tepat setelah judul yang Anda pilih. Pilih posisinya di bawah; hasil disimpan sebagai file baru.	Insert one or more EPUBs as new titles inside this book, right after the title you choose. Pick the position below; the result is saved as a new file.
+Pilih EPUB yang ditambahkan…	Choose EPUBs to add…
+Kosongkan pilihan	Clear selection
+Tambahkan & simpan…	Add & save…
+Pilih gambar pengganti…	Choose replacement image…
+Isi nomor gambar dulu	Enter the image number first
+Terapkan & simpan…	Apply & save…
+Memisahkan buku berdasarkan judul tingkat-1 di daftar isi; tiap bagian disimpan ke folder yang Anda pilih.	Splits the book by level-1 titles in the contents; each part is saved to the folder you choose.
+Pisahkan…	Split…
+Untuk buku yang daftar isinya datar (tanpa pengelompokan): dipecah tiap N bab menjadi buku-buku terpisah, sesuai urutan baca.	For books with a flat table of contents: split every N chapters into separate books, in reading order.
+Pisahkan per N bab…	Split every N chapters…
+Isi jumlah bab per buku (angka lebih dari 0)	Enter chapters per book (greater than 0)
+Belum ada EPUB dipilih (boleh lebih dari satu; urutan sesuai pilihan).	No EPUB selected yet (you can pick several; order follows selection).
+Pilih EPUB yang mau ditambahkan dulu	Choose EPUBs to add first
+Daftar judul belum termuat	Title list not loaded yet
+Menambahkan…	Adding…
+Tidak ada gambar di bab buku ini.	No images in this book's chapters.
+Gagal membaca gambar	Couldn't read image
+Memproses…	Processing…
+Memisahkan…	Splitting…
+Gagal menyimpan	Couldn't save
+Tersimpan. Lanjut ke cerita berikutnya…	Saved. Continuing with the next story…
+Tersimpan. Menutup alat dan membuka hasilnya…	Saved. Closing the tool and opening the result…
+Menyiapkan pratinjau…	Preparing preview…
+Dibatalkan. File asli tidak diubah dan tidak ada yang disimpan.	Cancelled. The original is unchanged and nothing was saved.
+Pratinjau hasil	Result preview
+Simpan…	Save…
+Hasil disimpan di folder sumber.	Result saved in the source folder.
+Folder hasil belum dipilih.	No output folder chosen.
+Terapkan beberapa proses sekaligus ke satu folder EPUB (atau beberapa file pilihan). Hasilnya disimpan sebagai file baru berakhiran _rapi.epub; file asli tidak diubah. Satu laporan ditampilkan di akhir.	Run several processes at once on a folder of EPUBs (or selected files). Results are saved as new files ending in _rapi.epub; originals are unchanged. One report is shown at the end.
+Pilih folder berisi EPUB…	Choose a folder of EPUBs…
+Atau pilih beberapa file EPUB…	Or choose several EPUB files…
+simpan hasil di folder sumber (bila sumbernya folder)	save results in the source folder (when the source is a folder)
+Pilih folder hasil…	Choose output folder…
+periksa & perbaiki otomatis (gambar/tautan putus, bab kosong, daftar isi)	check & auto-fix (broken images/links, empty chapters, contents)
+rapikan spasi, baris kosong, indentasi	tidy spaces, blank lines, indentation
+rata kiri-kanan	justify
+Mulai proses	Start process
+Hentikan	Stop
+Berhenti setelah file yang sedang diproses…	Stopping after the current file…
+Tidak ada proses berjalan	No process is running
+Proses sedang berjalan	A process is running
+Pilih minimal satu proses	Choose at least one process
+Pilih folder atau file EPUB dulu	Choose an EPUB folder or files first
+Pilih folder hasil dulu	Choose an output folder first
+Membaca daftar file…	Reading file list…
+Tidak ada file .epub yang ditemukan.	No .epub files found.
+Menggabung beberapa EPUB menjadi satu EPUB, berurutan sesuai urutan dipilih.	Merges several EPUBs into one, in the order selected.
+Tambah EPUB…	Add EPUB…
+Judul gabungan	Merged title
+tampilkan bab tiap buku di daftar isi	show each book's chapters in the contents
+Gabung & simpan…	Merge & save…
+Minimal 2 buku	At least 2 books
+Gabungan	Merged
+Menggabung…	Merging…
+Belum ada buku. Tambahkan minimal 2 EPUB (urutan sesuai urutan dipilih).	No books yet. Add at least 2 EPUBs (order follows selection).
+Satu tautan per baris: tautan cerita, tautan bab, atau angka ID Wattpad; tautan halaman web lain (mis. Privatter yang publik) juga bisa dan langsung jadi EPUB. Hasil berupa EPUB dengan semua gambarnya. Unduhan yang gagal atau terhenti di tengah jalan bisa dilanjutkan: bab dan gambar yang sudah terambil disimpan di perangkat, jadi hanya sisanya yang diunduh lagi. Untuk bacaan pribadi; hormati hak cipta penulis.	One link per line: story link, chapter link, or Wattpad ID number; other web page links (e.g. public Privatter) also work. The result is an EPUB with all images. Failed or interrupted downloads can be resumed: fetched chapters and images are kept on the device. For personal reading; respect authors' copyright.
+Unduh hanya lewat Wi-Fi / jaringan tak berbayar	Download only on Wi-Fi / unmetered networks
+Pilih / ganti folder tujuan…	Choose / change output folder…
+Unduh	Download
+Hentikan (progres tersimpan)	Stop (progress is saved)
+Berhenti setelah bab yang sedang berjalan selesai…	Stopping after the current chapter…
+Tidak ada unduhan berjalan	No download is running
+Perbarui hanya mengambil bab baru; bab lama dipakai dari penyimpanan perangkat dan file EPUB-nya ditimpa.	Update only fetches new chapters; old ones come from device storage and the EPUB is overwritten.
+Memeriksa bab baru untuk semua cerita yang sudah diunduh, berkala di latar belakang, lalu memberi notifikasi. Yang diperiksa hanya daftar bab; untuk mengambil bab barunya tekan Perbarui di atas. Android bisa menunda jadwal saat hemat baterai.	Periodically checks all downloaded stories for new chapters in the background and notifies you. Only the chapter list is checked; press Update above to fetch them. Android may delay this in battery saver.
+Cek bab baru otomatis	Check new chapters automatically
+Hanya lewat Wi-Fi / jaringan tak berbayar	Only on Wi-Fi / unmetered networks
+Cek bab baru sekarang	Check new chapters now
+Tunggu unduhan selesai dulu	Wait for the download to finish
+Memeriksa…	Checking…
+Gagal memeriksa. Coba lagi.	Check failed. Try again.
+Tidak ada cerita yang bisa diperiksa (belum ada unduhan, atau jaringan bermasalah).	No stories to check (no downloads yet, or network problem).
+Belum ada cerita yang diunduh lewat versi ini.	No stories downloaded with this version yet.
+Perbarui 	Update 
+Hapus cache?	Clear cache?
+Bab dan gambar yang tersimpan di perangkat dihapus untuk menghemat ruang. File EPUB hasil unduhan tidak ikut terhapus, tetapi Perbarui berikutnya harus mengunduh ulang semua bab.	Chapters and images stored on the device are deleted to free space. Downloaded EPUBs are kept, but the next Update must fetch all chapters again.
+Unduhan sedang berjalan	A download is running
+Isi tautan dulu	Enter a link first
+Pilih folder tujuan dulu (cukup sekali)	Choose an output folder first (only once)
+Opsi hanya Wi-Fi aktif, tetapi jaringan sekarang berbayar. Sambungkan Wi-Fi dulu.	Wi-Fi only is on, but the current network is metered. Connect to Wi-Fi first.
+Unduhan cerita selesai	Story download finished
+Lakukan hal yang sama untuk file berikutnya	Do the same for the next file
+Semua cerita sudah terbaru	All stories are up to date
+Ringkasan perubahan	Change summary
+Kumpulan cerita 	Story collection 
+Cerita 	Story 
+Info cerita tidak bisa diambil, memakai data tersimpan…	Couldn't get story info, using saved data…
+Tidak ada bab baru (file disusun ulang)	No new chapters (file rebuilt)
+Bab 	Chapter 
+ bab baru: 	 new chapters: 
+Tidak Diketahui	Unknown
+Ukuran File	File size
+Perkiraan Halaman	Estimated pages
+Jumlah Bab	Chapters
+Jumlah Kata	Words
+Tidak Diketahui (ketuk untuk mengatur)	Unknown (tap to set)
+Belum dibaca	Unread
+Perkiraan Halaman Dibaca	Estimated pages read
+Hapus Statistik	Delete statistics
+Penulis (pisahkan dengan koma)	Authors (comma separated)
+Bahasa (kode, mis. id atau en)	Language (code, e.g. id or en)
+Subjek (pisahkan dengan koma)	Subjects (comma separated)
+File tidak bisa dibuka	File can't be opened
+kesalahan tidak diketahui	unknown error
+File tidak bisa ditulis	File can't be written
+Atur koleksi…	Manage collections…
+Cari riwayat	Search history
+Cari unduhan	Search downloads
+Modul Rust tidak termuat, jadi riwayat tidak tersedia.	Rust module not loaded, so history is unavailable.
+Belum ada unduhan.	No downloads yet.
+Belum ada riwayat.	No history yet.
+Tidak ada hasil.	No results.
+Buka di tab baru (latar belakang)	Open in new tab (background)
+(tanpa nama)	(no name)
+Pengunduh halaman	Page downloader
+Hari ini	Today
+Berhasil masuk. Kembali ke aplikasi Versailles reader.	Signed in. Return to the Versailles reader app.
+Login dibatalkan atau ditolak.	Sign-in cancelled or denied.
+Isi Client ID dulu	Enter the Client ID first
+Isi Client Secret dulu	Enter the Client Secret first
+Folder tujuan tidak ditemukan	Destination folder not found
+Belum diatur	Not set up
+Penyimpanan cloud belum diatur	Cloud storage isn't set up
+Unggahan sedang berjalan	An upload is running
+Berkas font tidak bisa dimuat oleh Android.	Android couldn't load the font file.
+Selamat datang di Versailles reader	Welcome to Versailles reader
+Baca dan edit EPUB dalam satu aplikasi yang ringan.	Read and edit EPUB in one lightweight app.
+Alat yang lengkap	Complete tools
+Editor EPUB, Alat EPUB, tanda & catatan, pencarian, statistik baca, dan cadangan otomatis.	EPUB editor, EPUB tools, highlights & notes, search, reading statistics, and auto backup.
+Agar bisa membuka dan menyimpan langsung di folder mana pun, aktifkan akses file untuk aplikasi ini.	To open and save directly in any folder, allow file access for this app.
+Hanya mengubah tampilan aplikasi; huruf isi cerita diatur di bagian Font cerita dan Ukuran huruf dasar	Only changes the app's look; story fonts are set under Story font and Base font size
+Ukuran standar	Standard size
+Ketik angka px langsung lalu tekan selesai	Type a px value, then press done
+Halaman	Page
+Seluruh aplikasi mengikuti dua warna ini. Pilih kertas gelap dan teks terang untuk tema gelap sendiri.	The whole app follows these two colors. Pick dark paper and light text for your own dark theme.
+Malam selesai	Night ends
+Lapisan jingga tipis untuk mengurangi cahaya biru di malam hari. Kekuatan digeser di atas; Otomatis malam mengikuti jam malam di atas.	A thin orange layer to reduce blue light at night. Adjust strength above; Auto at night follows the night hours above.
+Ganti halaman: volume bawah = halaman berikutnya, volume atas = sebelumnya (saat membaca, bukan saat mengedit).	Turn pages: volume down = next, volume up = previous (while reading, not editing).
+Folder per halaman	Folders per page
+Semua	All
+Koleksi: belum ada	Collection: none yet
+Semua koleksi	All collections
+Daftar	List
+Grid dengan judul	Grid with titles
+Hanya sampul (tanpa judul)	Covers only (no titles)
+Gagal ganti nama: file ini dibuka lewat Buka file, bukan dari folder. Tambahkan folder lewat + Folder lalu buka dari sana	Rename failed: this file was opened with Open file, not from a folder. Add the folder with + Folder and open it there
+Sedang dibaca	Currently reading
+belum pernah	never
+Isi folder per halaman	Folder items per page
+Terakhir dibuka (tanpa folder)	Last opened (no folders)
+Cari juga di subfolder	Also search subfolders
+Hasil ganti	Replace results
+Hapus sorotan	Remove highlight
+Tambah penanda di posisi ini	Add bookmark here
+Grafik 7 hari (menit)	7-day chart (minutes)
+Hapus bab	Delete chapter
+Bab dihapus	Chapter deleted
+Bab kosong baru	New blank chapter
+Sisipkan dari file EPUB (bisa banyak file)…	Insert from EPUB files (several allowed)…
+Bab baru ditambahkan. Ketuk tombol edit untuk mulai menulis.	New chapter added. Tap edit to start writing.
+Gabung bab	Merge chapters
+Bab digabung	Chapters merged
+Pecah bab	Split chapter
+Bab dipecah menjadi dua	Chapter split in two
+Penulis (boleh kosong)	Author (optional)
+Nomor seri, mis. 1 atau 2.5	Series number, e.g. 1 or 2.5
+Tanggal terbit: 2024, 2024-05, atau 2024-05-17	Publication date: 2024, 2024-05, or 2024-05-17
+Penulis	Author
+Susun ulang bab	Reorder chapters
+Pilih gambar dari galeri…	Choose image from gallery…
+Pilih dari gambar di buku (nomor)…	Choose from book images (number)…
+Buat sampul teks (judul + penulis)	Make a text cover (title + author)
+Pilih acak dari gambar buku	Pick a random book image
+Hapus sampul	Remove cover
+Sampul diperbarui	Cover updated
+Kamu akan diminta memilih nama dan tempat menyimpan.	You'll be asked for a name and location.
+Unggah ke cloud (pilih Drive, OneDrive, dll.)	Upload to cloud (Drive, OneDrive, etc.)
+Google Drive (masuk dengan akun)	Google Drive (sign in)
+OneDrive (masuk dengan akun)	OneDrive (sign in)
+Dropbox (masuk dengan akun)	Dropbox (sign in)
+Belum ada folder otomatis.	No auto folders yet.
+Berkas ini dibuka hanya untuk dibaca (editor hanya untuk EPUB)	This file is read-only (the editor is for EPUB only)
+Standard Ebooks (rilis baru)	Standard Ebooks (new releases)
+Selesai dibacakan	Finished reading aloud
+Kata sandi (opsional)	Password (optional)
+Cari buku…	Search books…
+Tambah judul / file	Add titles / files
+Gambar di buku	Book images
+Hapus gambar (nomor: 3 · 1,4,6-8 · semua)	Delete images (numbers: 3 · 1,4,6-8 · all)
+Ganti gambar nomor…	Replace image number…
+Pisah per jumlah bab	Split by chapter count
+Jumlah bab per buku	Chapters per book
+Di paling awal (sebelum judul 1)	At the very start (before title 1)
+Sumber belum dipilih.	No source selected.
+Sumber dan folder hasil	Source and output folder
+Proses yang dijalankan	Processes to run
+Sampul	Cover
+sampul tidak diubah	don't change cover
+buat otomatis jika belum ada sampul	create automatically if there's no cover
+buat sampul teks (judul + penulis)	make a text cover (title + author)
+acak dari gambar buku	random book image
+hapus sampul dari semua file yang dipilih	remove covers from all selected files
+Penulis (kosong = tidak diubah)	Author (empty = unchanged)
+Berkas yang digabung	Files to merge
+Tautan cerita	Story links
+Folder dan jaringan	Folder and network
+Cerita yang sudah diunduh	Downloaded stories
+Folder tujuan belum dipilih. Anda cukup memilihnya sekali; unduhan berikutnya langsung masuk ke folder yang sama.	No output folder yet. You only choose it once; later downloads go there.
+Dihentikan. Cerita yang sudah terunduh tersimpan di perangkat; tekan Lanjutkan untuk meneruskan.	Stopped. Downloaded stories are kept on the device; press Resume to continue.
+Mengambil halaman…	Fetching page…
+Mencari ID cerita…	Looking up story ID…
+[!] ID cerita tidak ditemukan	[!] Story ID not found
+Gagal mengunduh daftar filter. Periksa sambungan internet.	Couldn't download the filter list. Check your connection.
+Bab baru Wattpad	New Wattpad chapters
+Bawaan	Built-in
+Normal	Normal
+Persen terhadap ukuran huruf. Antar paragraf 45% adalah bawaan; naikkan agar paragraf lebih terpisah. Jarak kata dan huruf yang lebih renggang membantu pembaca yang lebih nyaman dengan teks longgar.	Percent of font size. Paragraph spacing 45% is the default; raise it to separate paragraphs more. Wider word and letter spacing helps readers who prefer looser text.
+Otomatis	Auto
+Gulir	Scroll
+Dua kolom	Two columns
+Halaman: teks satu layar penuh; geser atau ketuk tepi layar untuk membalik halaman seperti kertas, dengan efek lipatan halaman. Gulir: teks menggulir panjang.	Pages: one full screen of text; swipe or tap the screen edge to turn pages like paper, with a page-curl effect. Scroll: one long scrolling text.
+Dua kolom bergaya buku, otomatis di layar lebar atau landscape. Ketuk sisi kiri/kanan atau geser untuk ganti halaman, ketuk tengah untuk bilah. Saat mengedit kembali ke satu kolom.	Book-style two columns, automatic on wide or landscape screens. Tap left/right or swipe to turn pages, tap the middle for the bars. Editing returns to one column.
+Malam mulai	Night starts
+Selalu	Always
+Otomatis malam	Auto at night
+Kekuatan	Strength
+Default	Default
+Jadikan default	Set as default
+Pakai default	Use default
+Tutup tab ini	Close this tab
+Tutup tab lainnya	Close other tabs
+Sorotan	Highlights
+Nama seri	Series name
+Penerbit	Publisher
+Bahasa	Language
+Nomor seri	Series number
+Tanggal terbit	Publication date
+Rentetan membaca	Reading streak
+Sorotan	Highlights
+Catatan kaki	Footnote
+Buka halaman	Open page
+Oke	OK
+Gulir otomatis	Auto scroll
+Penyimpanan…	Storage…
+Penyimpanan	Storage
+Gulir otomatis hanya untuk mode baca gulir	Auto scroll works only in scrolling read mode
+Pilih sebuah nama atau kata	Select a name or word
+Terbaru	Latest
+Cadangan versi lama buku	Old book backups
+Unduhan cerita	Story downloads
+Draf belum disimpan	Unsaved drafts
+Data browser	Browser data
+Cache	Cache
+Lainnya (riwayat, font, ikon)	Other (history, fonts, icons)
+Salinan sebelum buku ditimpa.	Copies made before a book was overwritten.
+File yang dihapus tidak bisa dipulihkan lagi.	Deleted files can no longer be restored.
+Bab akan diunduh ulang saat cerita diperbarui.	Chapters will be downloaded again on update.
+Editan yang belum disimpan akan hilang.	Unsaved edits will be lost.
+Kamu akan keluar dari akun di semua situs.	You will be signed out of all sites.
+File sementara. Aman dihapus.	Temporary files. Safe to delete.
+Kembali ke beranda dulu untuk menghapus cache	Go to Home before clearing the cache
+Buku	Books
+Grup	Group
+Subjek	Subject
+Membaca data buku…	Reading book data…
+☑ Pilih buku	☑ Select books
+Cek kembar & rusak	Find duplicates & broken
+Lanjutkan membaca	Continue reading
+Rating & catatan	Rating & note
+Ketuk untuk menilai	Tap to rate
+Catatan singkat (opsional)	Short note (optional)
+Pilih buku	Select books
+Belum ada buku yang dipilih	No book selected
+Tambah tag	Add tag
+Masukkan ke grup	Add to group
+Beri rating	Rate
+Keluarkan dari rak	Remove from shelf
+Memeriksa folder…	Checking folder…
+Pengingat…	Reminder…
+Pengingat dipasang	Reminder set
+Pengingat dimatikan	Reminder turned off
+Matikan	Turn off
+Muat ulang	Reload
+Putar layar	Rotate screen
+Pengaturan	Settings
+Unduhan	Downloads
+Tab baru	New tab
+Tampilan desktop	Desktop site
+Temukan di halaman	Find in page
+Simpan halaman	Save page
+Sumber halaman	Page source
+Pramuat halaman	Preload pages
+Pramuat aktif	Preload on
+Pramuat mati	Preload off
+Layar penuh	Fullscreen
+Tutup menu	Close menu
+Hapus cache	Clear cache
+Berkas sementara semua situs dibuang.	Temporary files of all sites are removed.
+Cache dihapus	Cache cleared
+Hapus cookie	Clear cookies
+Hapus cookie?	Clear cookies?
+Kamu akan keluar dari semua akun di browser ini.	You will be signed out of every account in this browser.
+Cookie dihapus	Cookies cleared
+Ekspor cadangan	Export backup
+Impor cadangan	Import backup
+Impor cadangan?	Import backup?
+Situs, tab, riwayat, dan pengaturan browser sekarang akan diganti.	Current sites, tabs, history and browser settings will be replaced.
+Cadangan disimpan	Backup saved
+Cadangan diimpor; buka lagi browser	Backup imported; open the browser again
+Tekan kembali untuk keluar dari layar penuh	Press back to leave fullscreen
+Ukuran teks	Text size
+Cari di halaman	Find in page
+Halaman tidak bisa disimpan	The page couldn't be saved
+Unduh?	Download?
+Unduh sebagai EPUB?	Download as EPUB?
+Bawaan HP	Phone default
+AdGuard (blokir iklan)	AdGuard (blocks ads)
+Kustom (alamat DoH)…	Custom (DoH address)…
+DNS browser	Browser DNS
+Alamat DoH	DoH address
+DNS aktif dan berfungsi	DNS is on and working
+Notifikasi dimatikan	Notifications are off
+Aktifkan notifikasi Versailles supaya progres unduhan tampil di bilah notifikasi.	Turn on Versailles notifications to see download progress.
+Buka Setelan	Open Settings
+Pengalihan iklan diblokir	Ad redirect blocked
+Bukan video ini…	Not this video…
+Pilih menurut lamanya	Choose by length
+▶ Putar	▶ Play
+⬇ Unduh	⬇ Download
+Lanjutkan	Resume
+Batalkan unduhan	Cancel download
+Terhenti	Stopped
+Kemarin	Yesterday
+Daftar bookmark	Bookmarks
+Belum ada bookmark	No bookmarks yet
+Bilah	Bars
+Perbarui filter	Update filters
+Aturan filter	Filter rules
+Izinkan iklan	Allow ads
+Blokir lagi	Block again
+Mode penyamaran	Incognito
+Mode penyamaran ditutup	Incognito closed
+Mode penyamaran: riwayat dan cookie tidak disimpan	Incognito: history and cookies aren't kept
+WebView HP ini belum mendukung mode penyamaran; perbarui Android System WebView	This WebView doesn't support incognito; update Android System WebView
+Gulir naik saja	Scroll up only
+Lokasi penyimpanan	Save to
+Folder baru	New folder
+Hapus folder (isinya dipindah keluar)	Delete folder (contents move out)
+Pilih semua	Select all
+Ekspor bookmark	Export bookmarks
+Bookmark diekspor	Bookmarks exported
+Ubah	Edit
+Pindahkan	Move
+Pindahkan ke	Move to
+Bagikan	Share
+Buka dulu halaman artikel	Open an article page first
+Halaman ini tidak punya teks artikel	This page has no article text
+Mode baca	Reader mode
+Mesin pencari	Search engine
+Mesin pencari: 	Search engine: 
+Pasang aplikasi torrent untuk membuka tautan ini	Install a torrent app to open this link
+Tidak ada aplikasi pemilih file	No file picker app
+Buka tab tertutup	Reopen closed tab
+Belum ada tab yang ditutup	No closed tabs yet
+Gagal menyimpan: 	Save failed: 
+Ekspor gagal: 	Export failed: 
+Unduh video	Download video
+Buka dari folder Download: 	Open from the Download folder: 
+berjalan	running
+gagal	failed
+File tidak bisa dihapus	Can't delete file
+Unggah	Upload
+Tulis cerita	Write a story
+Cerita baru	New story
+Tata letak	Layout
+Tombol navbar	Navbar buttons
+Bilah tab	Tab bar
+Isi menu	Menu items
+Bookmark halaman	Bookmark page
+Kolom alamat	Address bar
+Maju	Forward
+Atas	Top
+Bawah	Bottom
+Gestur	Gestures
+Geser navbar ke kiri	Swipe navbar left
+Geser navbar ke kanan	Swipe navbar right
+Geser navbar ke atas	Swipe navbar up
+Dua jari ke kiri	Two fingers left
+Dua jari ke kanan	Two fingers right
+Tidak ada	None
+Tab berikutnya	Next tab
+Tab sebelumnya	Previous tab
+Tutup tab	Close tab
+Unduhan serentak	Parallel downloads
+Lihat gambar saja	View images only
+Simpan semua gambar	Save all images
+Browser default	Default browser
+Kunci aplikasi	App lock
+Simpan di mana?	Save where?
+Folder Download	Download folder
+Pilih folder lain…	Choose another folder…
+Jadwalkan…	Schedule…
+Unduhan dijadwalkan	Download scheduled
+Muat ulang untuk kembali	Reload to go back
+Tidak ada gambar	No images
+Jenis kunci	Lock type
+Kata sandi	Password
+Buka kunci	Unlock
+Buat kunci baru	Create a new lock
+Ulangi sekali lagi	Repeat once more
+Tidak sama, ulangi dari awal	Does not match, start again
+Minimal 4 angka, huruf, atau titik	At least 4 digits, letters, or dots
+Salah, coba lagi	Wrong, try again
+Ganti kunci	Change lock
+Matikan kunci	Turn off lock
+Unduhan dimulai: 	Download started: 
+Unduhan selesai: 	Download finished: 
+Unduhan gagal: 	Download failed: 
+Satu jari ke kiri di halaman	One finger left on page
+Satu jari ke kanan di halaman	One finger right on page
+Tiap paket punya lisensi sendiri. Lisensi CC BY mewajibkan mencantumkan pembuatnya.	Each pack has its own license. CC BY licenses require crediting the author.
+Zoom teks cerita	Story text zoom
+Zoom −	Zoom out
+Zoom +	Zoom in
+Zoom default (100%)	Default zoom (100%)
+Zoom dengan cubit	Pinch to zoom
+Aktif	On
+Matikan bila layar sering ter-zoom tanpa sengaja.	Turn off if the screen often zooms by accident.
+Pembaruan aplikasi	App updates
+Cek pembaruan sekarang	Check for updates now
+Memeriksa GitHub saat aplikasi dibuka dan berkala di latar belakang.	Checks GitHub when the app opens and periodically in the background.
+Tampilan seluler	Mobile site
+Matikan pramuat	Stop preloading
+Mode normal	Normal mode
+Layar tegak	Portrait
+Layar mendatar	Landscape
