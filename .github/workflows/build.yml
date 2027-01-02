@@ -13,7 +13,7 @@ jobs:
       # Modul Rust (alat EPUB, daftar isi, metadata, rapikan teks, dsb.). Bila tes atau build Rust gagal, build ikut gagal
       # (sebelumnya APK tetap dibuat tanpa modul; sekarang Kotlin tidak punya salinan cadangan lagi).
       - uses: dtolnay/rust-toolchain@stable
-        with: { targets: aarch64-linux-android }
+        with: { targets: "aarch64-linux-android,armv7-linux-androideabi" }
       - uses: Swatinem/rust-cache@v2
         with: { workspaces: rust/epubcore }
       - uses: taiki-e/install-action@v2
@@ -22,7 +22,7 @@ jobs:
         run: cd rust/epubcore && cargo test --release
       - name: Build modul Rust
         run: |
-          cd rust/epubcore && cargo ndk -t arm64-v8a -o ../../app/src/main/jniLibs build --release
+          cd rust/epubcore && cargo ndk -t arm64-v8a -t armeabi-v7a -o ../../app/src/main/jniLibs build --release
       
       - uses: gradle/actions/setup-gradle@v6
         with: { gradle-version: "8.7" }
