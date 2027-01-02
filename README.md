@@ -56,10 +56,10 @@ Release builds are signed with your own key: set `KEYSTORE_FILE` and `KEYSTORE_P
 To build locally you need JDK 17, the Android SDK and NDK, Gradle 8.7, Rust and `cargo-ndk`:
 
 ```sh
-rustup target add aarch64-linux-android
+rustup target add aarch64-linux-android armv7-linux-androideabi
 cargo install cargo-ndk
 (cd rust/epubcore && cargo test --release && \
-  cargo ndk -t arm64-v8a -o ../../app/src/main/jniLibs build --release)
+  cargo ndk -t arm64-v8a -t armeabi-v7a -o ../../app/src/main/jniLibs build --release)
 gradle assembleRelease
 ```
 
