@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="icon_name" type="id" />
+    <item name="compact_done" type="id" />
+</resources>
