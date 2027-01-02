@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Peran warna Material Design 3 (gelap). Nilainya sama dengan M3.dark di M3.kt. -->
+    <color name="md_primary">#E0E0E0</color>
+    <color name="md_on_primary">#1E1E1E</color>
+    <color name="md_primary_container">#4A4A4A</color>
+    <color name="md_on_primary_container">#F0F0F0</color>
+    <color name="md_secondary_container">#424242</color>
+    <color name="md_on_secondary_container">#EDEDED</color>
+    <color name="md_error">#FFB4AB</color>
+    <color name="md_on_error">#690005</color>
+    <color name="md_error_container">#93000A</color>
+    <color name="md_on_error_container">#FFDAD6</color>
+    <color name="md_surface">#1E1E1E</color>
+    <color name="md_on_surface">#E6E6E6</color>
+    <color name="md_surface_variant">#484848</color>
+    <color name="md_on_surface_variant">#B0B0B0</color>
+    <color name="md_surface_container_high">#303030</color>
+    <color name="md_outline">#8C8C8C</color>
+    <color name="md_outline_variant">#484848</color>
+    <color name="md_inverse_surface">#E6E6E6</color>
+    <color name="md_inverse_on_surface">#2B2B2B</color>
+    <color name="md_inverse_primary">#424242</color>
+    <color name="md_ripple">#22E6E6E6</color>
+</resources>
