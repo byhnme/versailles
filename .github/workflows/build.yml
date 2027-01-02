@@ -22,11 +22,10 @@ jobs:
         run: cd rust/epubcore && cargo test --release
       - name: Build modul Rust
         run: |
-          export ANDROID_NDK_HOME="${ANDROID_NDK_LATEST_HOME:-$ANDROID_NDK_HOME}"
-          cd rust/epubcore
-          cargo ndk -t arm64-v8a -o ../../app/src/main/jniLibs build --release
-          ls -lh ../../app/src/main/jniLibs/arm64-v8a
-
+          VER=$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' app/build.gradle.kts)
+          CODE=$((32 + GITHUB_RUN_NUMBER))
+          gh release create "v${VER}-${CODE}" app/build/outputs/apk/release/Versailles.apk --title "Versailles ${VER} (build ${CODE})" --notes "$(printf 'versionName: %s\nversionCode: %s\nBuild %s' "$VER" "$CODE" "$GITHUB_SHA")" --target "${GITHUB_SHA}" --latest
+      
       - uses: gradle/actions/setup-gradle@v6
         with: { gradle-version: "8.7" }
       # Hanya Versailles (APK release (R8: kode dan resource dipangkas, lebih kecil dan cepat). tanpa APK debug).
